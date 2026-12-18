@@ -1,6 +1,6 @@
 # 大島商船 キャンパスナビ
 
-[アプリを開く](https://yuk1siro.github.io/oshima-campus/)
+[アプリを開く](https://yuk1siro.github.io/oshima-campus/)　・　[Googleで登録・ログイン](https://yuk1siro.github.io/oshima-campus/#account)
 
 大島商船高等専門学校の学生向けに制作した非公式の個人用アプリです。学校の公式サービスではありません。
 
@@ -15,4 +15,4 @@
 - [防長交通・周防大島町の時刻表](https://www.town.suo-oshima.lg.jp/uploaded/attachment/24217.pdf) と [JR西日本の運行情報](https://trafficinfo.westjr.co.jp/)
 - [気象庁の山口県予報](https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=350000)を加工して表示
 
-教室の割り当てと建物の寸法は推定を含みます。時刻は予定で、当日の変更・実際の運行状況は学校および各事業者の発表でご確認ください。
+教室の割り当て、建物の寸法、机や扉、植栽の位置は推定を含みます。時刻は予定で、当日の変更・実際の運行状況は学校および各事業者の発表でご確認ください。
