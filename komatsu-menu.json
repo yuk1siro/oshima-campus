@@ -1,0 +1,18 @@
+{
+  "fixed": [
+    {
+      "title": "カレーうどん",
+      "price": 300
+    },
+    {
+      "title": "和麺",
+      "price": 250
+    },
+    {
+      "title": "唐揚げ",
+      "price": 200
+    }
+  ],
+  "weekly": [],
+  "daily": []
+}
